@@ -43,9 +43,9 @@ pinout:
   uo[7]: ""
 
   # Bidirectional pins
-  uio[0]: "OI0"
-  uio[1]: "OI1"
-  uio[2]: "OI2"
+  uio[0]: "B0"
+  uio[1]: "B1"
+  uio[2]: "B2"
   uio[3]: ""
   uio[4]: ""
   uio[5]: ""
