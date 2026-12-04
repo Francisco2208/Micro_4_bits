@@ -1,6 +1,6 @@
 # Tiny Tapeout project information
 project:
-  title:        "Micro 4 bits"      # Project title
+  title:        "tt_um_von_neumann_cpu4"      # Project title
   author:       "Panchito"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  ""      # One line description of what your project does
