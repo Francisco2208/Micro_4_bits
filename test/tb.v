@@ -18,15 +18,10 @@ module tb ();
   wire [7:0] uio_out;
   wire [7:0] uio_oe;
 
+  tt_um_mcu4bit user_project (
 `ifdef GL_TEST
-  wire VPWR = 1'b1;
-  wire VGND = 1'b0;
-`endif
-
-  tt_um_mcu4bit user_project(
-`ifdef GL_TEST
-      .VDD    (VPWR),
-      .VSS    (VGND),
+      .vdd    (1'b1),
+      .vss    (1'b0),
 `endif
       .ui_in  (ui_in),
       .uo_out (uo_out),
