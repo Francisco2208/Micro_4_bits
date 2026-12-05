@@ -24,9 +24,9 @@ project:
 inout:
   # Inputs
   ui[0]: "a0"
-  ui[1]: "ena"
-  ui[2]: "clk"
-  ui[3]: "rst"
+  ui[1]: "a1"
+  ui[2]: "a2"
+  ui[3]: "a3"
   ui[4]: ""
   ui[5]: ""
   ui[6]: ""
